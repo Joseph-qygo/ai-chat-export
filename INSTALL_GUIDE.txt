@@ -1,0 +1,24 @@
+============================================================
+AI Chat Export v1.0 — Quick 30-Second Installation Guide
+============================================================
+
+HOW TO INSTALL IN CHROME / EDGE / BRAVE / ARC:
+1. Download or clone this repository to a permanent folder on your computer.
+2. Open Chrome and type `chrome://extensions` in the address bar.
+3. Turn ON "Developer mode" (top-right toggle).
+4. Click "Load unpacked" (top-left button) and select the `extension` folder.
+5. Pin "AI Chat Export Pro" to your Chrome toolbar!
+
+FREE FEATURES (INCLUDED):
+- Clean Markdown (.md) export with code blocks, tables, headings & lists
+- Structured JSON (.json) export
+- Selective turn picker (Full chat / AI answers only / Pick turns)
+
+PRO FEATURES ($9 ONE-TIME LIFETIME):
+- Obsidian Vault Markdown (auto YAML frontmatter + [!question] callouts)
+- Styled Print-Ready PDF (Clean Modern, Academic Serif, Developer Dark)
+- Get your instant Pro license key here:
+  https://kiltonstudio.gumroad.com/l/ai-chat-export-pro
+
+100% LOCAL & PRIVATE:
+All conversation extraction and document formatting runs strictly inside your browser. Zero chat data is ever sent to external servers.
