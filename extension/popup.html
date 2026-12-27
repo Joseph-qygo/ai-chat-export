@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Chat Export Pro</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div class="brand">
+        <div class="logo">AI</div>
+        <div>
+          <h1>AI Chat Export Pro</h1>
+          <p class="sub">100% Local · ChatGPT / Claude / Gemini / DeepSeek</p>
+        </div>
+      </div>
+      <span id="planBadge" class="badge badge-free">Free</span>
+    </header>
+
+    <div id="statusBox" class="status">Scanning active conversation...</div>
+
+    <section id="workspace" class="workspace hidden">
+      <div class="meta-bar">
+        <span id="platformTag" class="pill">ChatGPT</span>
+        <span id="msgCount" class="count">0 messages</span>
+        <div class="quick-sel">
+          <button id="btnAll" type="button" class="link-btn">All</button>
+          <button id="btnAiOnly" type="button" class="link-btn">AI Only</button>
+        </div>
+      </div>
+
+      <div id="turnList" class="turn-list"></div>
+
+      <div class="theme-row">
+        <label for="pdfTheme">PDF Theme:</label>
+        <select id="pdfTheme">
+          <option value="clean">Clean Modern</option>
+          <option value="academic">Academic Serif</option>
+          <option value="dark">Developer Dark</option>
+        </select>
+      </div>
+
+      <div class="btn-grid">
+        <button id="btnExportMd" type="button" class="btn btn-sec">Markdown (.md)</button>
+        <button id="btnExportJson" type="button" class="btn btn-sec">JSON (.json)</button>
+        <button id="btnExportObsidian" type="button" class="btn btn-pro">
+          <span class="pro-tag">PRO</span> Obsidian Vault (.md)
+        </button>
+        <button id="btnExportPdf" type="button" class="btn btn-primary">
+          <span class="pro-tag">PRO</span> Styled Print PDF
+        </button>
+      </div>
+    </section>
+
+    <section id="licenseBox" class="license-box">
+      <div class="lic-head">
+        <span>Unlock Pro ($9 one-time · lifetime)</span>
+        <a id="buyLink" href="https://gumroad.com/" target="_blank" rel="noreferrer">Get License Key →</a>
+      </div>
+      <div class="lic-row">
+        <input id="licInput" type="text" placeholder="Paste your Gumroad license key" />
+        <button id="btnActivate" type="button" class="btn-dark">Activate</button>
+      </div>
+      <div id="licMsg" class="lic-msg"></div>
+    </section>
+  </div>
+
+  <script src="exporter.js"></script>
+  <script src="license.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

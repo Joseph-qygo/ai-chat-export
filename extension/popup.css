@@ -1,0 +1,197 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  width: 380px;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 13px;
+}
+.hidden { display: none !important; }
+.wrap { padding: 14px; }
+.hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.brand { display: flex; align-items: center; gap: 9px; }
+.logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h1 { font-size: 14px; font-weight: 800; line-height: 1.2; }
+.sub { font-size: 10.5px; color: #64748b; margin-top: 2px; }
+.badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.badge-free { background: #e2e8f0; color: #475569; }
+.badge-pro { background: #dcfce7; color: #15803d; }
+
+.status {
+  margin-top: 12px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 12px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.workspace { margin-top: 12px; }
+.meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.pill {
+  background: #eef2ff;
+  color: #4338ca;
+  font-weight: 700;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.count { font-size: 11.5px; color: #64748b; font-weight: 600; }
+.quick-sel { display: flex; gap: 6px; }
+.link-btn {
+  border: 0;
+  background: transparent;
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.turn-list {
+  max-height: 165px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+.turn-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 5px 6px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+.turn-row:hover { background: #f8fafc; }
+.turn-role {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.role-u { background: #e0e7ff; color: #3730a3; }
+.role-a { background: #dcfce7; color: #166534; }
+.turn-preview {
+  color: #334155;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.theme-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #475569;
+  font-weight: 600;
+}
+.theme-row select {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 4px 8px;
+  font-size: 12px;
+  background: #fff;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.btn {
+  border: 0;
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.btn:hover { opacity: 0.92; }
+.btn-sec { background: #fff; border: 1px solid #cbd5e1; color: #1e293b; }
+.btn-pro { background: #eef2ff; border: 1px solid #c7d2fe; color: #3730a3; }
+.btn-primary { background: linear-gradient(135deg, #4f46e5, #6d28d9); color: #fff; }
+.pro-tag {
+  font-size: 9px;
+  font-weight: 800;
+  background: #fbbf24;
+  color: #451a03;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+.license-box {
+  margin-top: 12px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px;
+}
+.lic-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  margin-bottom: 7px;
+}
+.lic-head a { color: #4f46e5; text-decoration: none; }
+.lic-row { display: flex; gap: 6px; }
+.lic-row input {
+  flex: 1;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+.btn-dark {
+  border: 0;
+  background: #0f172a;
+  color: #fff;
+  border-radius: 7px;
+  padding: 6px 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.lic-msg { margin-top: 5px; font-size: 11px; min-height: 14px; color: #e11d48; }
+.lic-msg.ok { color: #15803d; }
