@@ -2,14 +2,16 @@
 
 ![AI Chat Export Pro Cover](./assets/cover.png)
 
-**Stop losing formatting when copying long AI chats.**  
-**AI Chat Export** is a lightweight, **100% local Chrome Extension (Manifest V3)** that turns any **ChatGPT, Claude, Gemini, or DeepSeek** conversation into clean, publication-ready documents in 1 click — with **zero cloud servers, zero telemetry, and zero monthly subscriptions**.
+**Stop fighting broken code blocks and mangled tables when archiving long AI chats.**  
+**AI Chat Export** is a lightweight, **100% local Chrome Extension (Manifest V3)** that turns any **ChatGPT, Claude, Gemini, or DeepSeek** conversation into clean Markdown, JSON, Obsidian Vault notes, or print-ready PDFs in 1 click — with **zero cloud servers, zero telemetry, and zero monthly subscriptions**.
 
-[![Get Pro ($9 Lifetime on Gumroad)](https://img.shields.io/badge/Get%20Pro%20Version-%249%20One--Time%20on%20Gumroad-ff90e8?style=for-the-badge&logo=gumroad&logoColor=black)](https://kiltonstudio.gumroad.com/l/ai-chat-export-pro)
+[![Get Pro (Use code LAUNCH40 for 40% Off — $5.40 Lifetime)](https://img.shields.io/badge/Unlock%20Pro%20Lifetime-Use%20Code%20LAUNCH40%20(40%25%20Off%20%E2%86%92%20%245.40)-ff90e8?style=for-the-badge&logo=gumroad&logoColor=black)](https://kiltonstudio.gumroad.com/l/ai-chat-export-pro)
 
 ---
 
-## Why This Exists
+## Before vs. After
+
+![Manual Copy-Paste vs AI Chat Export Pro](./assets/before_after.png)
 
 Most AI chat exporters either:
 - Charge a **$7–$15/month subscription** just to export your own conversations, or
@@ -19,7 +21,7 @@ Most AI chat exporters either:
 
 ---
 
-## Supported Platforms
+## Supported Platforms (4-in-1)
 
 | Platform | URL | Status |
 | :--- | :--- | :---: |
@@ -30,9 +32,9 @@ Most AI chat exporters either:
 
 ---
 
-## Free vs. Pro ($9 One-Time, Lifetime Updates)
+## Free vs. Pro (One-Time Lifetime, No Subscription)
 
-| Feature | Free (Included Here) | Pro ($9 Lifetime) |
+| Feature | Free (Included Here) | Pro ($9 — `$5.40` with `LAUNCH40`) |
 | :--- | :---: | :---: |
 | 100% Local Browser Extraction (Zero Cloud) | Yes | Yes |
 | Multi-Platform (ChatGPT, Claude, Gemini, DeepSeek) | Yes | Yes |
@@ -43,13 +45,17 @@ Most AI chat exporters either:
 | **Styled Print-Ready PDF** (Clean Modern, Academic Serif, Developer Dark) | — | **Included** |
 | **Lifetime Updates + Instant Gumroad License Key** | — | **Included** |
 
-**[Unlock Pro ($9 One-Time Forever) → https://kiltonstudio.gumroad.com/l/ai-chat-export-pro](https://kiltonstudio.gumroad.com/l/ai-chat-export-pro)**
+### 3 Print-Ready PDF Themes (Pro)
+
+![3 Print-Ready PDF Themes](./assets/pdf_themes.png)
+
+**[Unlock Pro Forever on Gumroad (Use code `LAUNCH40` for 40% off — first 25 buyers) → https://kiltonstudio.gumroad.com/l/ai-chat-export-pro](https://kiltonstudio.gumroad.com/l/ai-chat-export-pro)**
 
 ---
 
 ## 30-Second Installation (Chrome / Edge / Brave / Arc)
 
-1. Download or clone this repository (or download the ready-to-use ZIP from [Gumroad](https://kiltonstudio.gumroad.com/l/ai-chat-export-pro)).
+1. Download or clone this repository (or grab the ready-to-use package from [Gumroad](https://kiltonstudio.gumroad.com/l/ai-chat-export-pro)).
 2. Open `chrome://extensions` in your browser.
 3. Enable **Developer mode** (top-right toggle).
 4. Click **Load unpacked** and select the `extension/` folder.
